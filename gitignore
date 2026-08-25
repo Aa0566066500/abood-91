@@ -1,0 +1,13 @@
+# Node.js
+node_modules/
+.env
+*.log
+
+# ملفات محلية
+.DS_Store
+*.local
+*.tmp
+config/config.local.json
+
+# ملفات iOS
+*.icloud
