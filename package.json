@@ -1,0 +1,14 @@
+{
+  "name": "screenshot-to-discord",
+  "version": "1.0.0",
+  "description": "إرسال لقطات شاشة إلى ديسكورد عبر Webhook وبوت",
+  "main": "src/discord-bot.js",
+  "scripts": {
+    "start": "node src/discord-bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  },
+  "author": "",
+  "license": "MIT"
+}
